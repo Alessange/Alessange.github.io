@@ -9,7 +9,7 @@ Owner: Towa Shixun Huang. These are his standing rules for `index.html` / `style
 
 ## Publications
 - Default view = "Selected" (toggle "Selected" / "All"); selected items carry `data-selected="1"`.
-- His first authorship is marked ON HIS NAME (not with a label): in `publication-item first-author` his `author-self` name is bold, blue, italic; as a co-author his name is just bold.
+- Style his `author-self` name in bold blue italics on every publication, regardless of author position.
 - Every paper has a TL;DR (`<p class="publication-note"><b>TL;DR</b> ...</p>`): its text fills exactly one line, one and a half lines, or two full lines at desktop width (prefer one line) -- never a short dangling tail on the last line; check by measuring the rendered line count.
 - Venue line: arXiv-only papers show NO venue line (the Paper link goes to arXiv). Accepted / published papers show the venue in the highlight colour (`p.venue-accepted`).
 - No topic categories / coloured tags.

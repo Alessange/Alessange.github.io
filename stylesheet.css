@@ -10,6 +10,7 @@
   --line: #e7e6e1;
   --underline: #c6c5bf;
   --media-bg: #f1f0ec;
+  --author-self-color: #1f4e8c;
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial,
     'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
   --serif: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', Georgia,
@@ -28,6 +29,7 @@
     --line: #26272b;
     --underline: #4b4d54;
     --media-bg: #1b1c1f;
+    --author-self-color: #8ab4f8;
   }
 }
 
@@ -348,8 +350,9 @@ h2 {
 }
 
 .author-self {
-  font-weight: 600;
-  color: var(--ink);
+  color: var(--author-self-color);
+  font-weight: 700;
+  font-style: italic;
 }
 
 .publication-links .muted,
@@ -543,15 +546,13 @@ h2 {
 .publication-item.first-author .publication-title { font-weight: 650; }
 .publication-note b { color: var(--ink); font-weight: 600; margin-right: 0.3rem; }
 
-/* 11-24 round 2: venue only when accepted (highlighted); first authorship on the name itself */
+/* 11-24 round 2: venue only when accepted (highlighted) */
 .first-label { display: none; }
 .venue-accepted { color: #9c3d12; font-weight: 600; }
 .venue-accepted em { font-style: italic; }
-.publication-item.first-author .author-self { color: #1f4e8c; font-weight: 700; font-style: italic; text-decoration: none; }
 .publication-item.first-author .publication-title { font-weight: 600; }
 @media (prefers-color-scheme: dark) {
   .venue-accepted { color: #f0a072; }
-  .publication-item.first-author .author-self { color: #8ab4f8; }
 }
 .publication-note { text-wrap: balance; }
 sup.corr { font-size: 0.72em; margin-left: 1px; }
