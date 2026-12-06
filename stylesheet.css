@@ -553,7 +553,7 @@ h2 {
   .venue-accepted { color: #f0a072; }
   .publication-item.first-author .author-self { color: #8ab4f8; }
 }
-.publication-note { text-wrap: pretty; }
+.publication-note { text-wrap: balance; }
 sup.corr { font-size: 0.72em; margin-left: 1px; }
 .corr-note { color: var(--muted); font-size: 0.86em; white-space: nowrap; }
 
