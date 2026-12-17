@@ -28,7 +28,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,500&amp;display=swap">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261205-2">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261217">
   </head>
 
   <body>
@@ -77,6 +77,7 @@
         </div>
         </div>
         <ul class="news-list">
+          <li><span class="news-date">Dec 2026</span> Released <a href="https://jin-cao-tma.github.io/narcissus/"><em>Narcissus</em></a>.</li>
           <li><span class="news-date">Dec 2026</span> Guest talk at UBC AI 360: <a href="talks/dl-physics/"><em>Deep Learning for Physics Simulation</em></a>.</li>
           <li><span class="news-date">Dec 2026</span> Released <a href="https://arxiv.org/abs/2612.00969v2"><em>WorldLifter</em></a>.</li>
           <li class="news-highlight"><span class="news-date">Nov 2026</span> Released <a href="prio/"><em>PRIO</em></a>.</li>
@@ -105,24 +106,11 @@
             <div>
               <p class="publication-title">PRIO: Pre-trained Representation for Interactive Objects in 4D Worlds</p>
               <p>
-                <span class="author-self">Shixun Huang</span>, Lifu Wei, Yue Chang<sup class="corr" tabindex="0" aria-label="Corresponding author" data-tip="Corresponding author">*</sup>, Chen Geng<sup class="corr" tabindex="0" aria-label="Corresponding author" data-tip="Corresponding author">*</sup>, Heng Zhang, Jinhyung Ahn,
+                <span class="author-self">Shixun Huang</span>, Lifu Wei, Yue&nbsp;Chang<sup class="corr" tabindex="0" aria-label="Corresponding author" data-tip="Corresponding author">*</sup>, Chen&nbsp;Geng<sup class="corr" tabindex="0" aria-label="Corresponding author" data-tip="Corresponding author">*</sup>, Heng Zhang, Jinhyung Ahn,
                 Caoliwen Wang, Siyuan Chen, Donglai Xiang, Jiajun Wu, Peter Yichen Chen
               </p>
               <p class="publication-links"><a href="https://arxiv.org/abs/2611.25500">Paper</a> / <a href="prio/">Project Page</a> / <span class="muted">Code (coming soon)</span></p>
               <p class="publication-note"><b>TL;DR</b> One forward pass makes meshes, points and 3D Gaussians move and deform in real time.</p>
-            </div>
-          </article>
-
-          <article class="publication-item" data-selected="1">
-            <img loading="lazy" decoding="async" src="images/publications/worldlifter-4x3.png" alt="WorldLifter: comparison of real, simulated, and generated SO-101 robot grasping">
-            <div>
-              <p class="publication-title">WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image</p>
-              <p>
-                Lifu Wei, Songhe Wang, <span class="author-self">Shixun Huang</span>, Siyuan Chen, Heng Zhang, Weijia Zeng,
-                Caoliwen Wang, Yuyang Wang, Kwang Moo Yi, Chuang Gan, Bo Dong, Xiao Cui, Chao Liu, David J. Miller, Peter Yichen Chen
-              </p>
-              <p class="publication-links"><a href="https://arxiv.org/abs/2612.00969v2">Paper</a></p>
-              <p class="publication-note"><b>TL;DR</b> Physics-grounded videos from one image train policies that transfer to real robots.</p>
             </div>
           </article>
 
@@ -162,6 +150,32 @@
               <p class="venue-accepted">ACM SIGGRAPH / Eurographics Symposium on Computer Animation (SCA), 2026</p>
               <p class="publication-links"><a href="https://arxiv.org/abs/2605.23462">Paper</a></p>
               <p class="publication-note"><b>TL;DR</b> A Koopman surrogate solves cyclic animation as periodic control, with no equations.</p>
+            </div>
+          </article>
+
+          <article class="publication-item" data-selected="1">
+            <video src="images/publications/narcissus.mp4" poster="images/publications/narcissus.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Narcissus: two simulated robot arms arrange tiles into a cat's face"></video>
+            <div>
+              <p class="publication-title">Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution</p>
+              <p>
+                Jin Cao, Wenkun He, <span class="author-self">Shixun Huang</span>, Haonan Ge, Yunze&nbsp;Liu<sup class="corr" tabindex="0" aria-label="Project lead" data-tip="Project lead">+</sup>, Jing&nbsp;Wang<sup class="corr" tabindex="0" aria-label="Project lead" data-tip="Project lead">+</sup>,
+                Yunong Liu, Peter Yichen Chen, Zhen Dong, Yuke Zhu, Linxi “Jim” Fan, Song Han, Han&nbsp;Cai<sup class="corr" tabindex="0" aria-label="Corresponding author" data-tip="Corresponding author">*</sup>
+              </p>
+              <p class="publication-links"><a href="https://arxiv.org/abs/2612.26114">Paper</a> / <a href="https://jin-cao-tma.github.io/narcissus/">Project Page</a></p>
+              <p class="publication-note"><b>TL;DR</b> Agents refine skills in digital twins built from video and calibrated with real robot logs.</p>
+            </div>
+          </article>
+
+          <article class="publication-item" data-selected="1">
+            <img loading="lazy" decoding="async" src="images/publications/worldlifter-4x3.png" alt="WorldLifter: comparison of real, simulated, and generated SO-101 robot grasping">
+            <div>
+              <p class="publication-title">WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image</p>
+              <p>
+                Lifu Wei, Songhe Wang, <span class="author-self">Shixun Huang</span>, Siyuan Chen, Heng Zhang, Weijia Zeng,
+                Caoliwen Wang, Yuyang Wang, Kwang Moo Yi, Chuang Gan, Bo Dong, Xiao Cui, Chao Liu, David J. Miller, Peter Yichen Chen
+              </p>
+              <p class="publication-links"><a href="https://arxiv.org/abs/2612.00969v2">Paper</a></p>
+              <p class="publication-note"><b>TL;DR</b> Physics-grounded videos from one image train policies that transfer to real robots.</p>
             </div>
           </article>
 
