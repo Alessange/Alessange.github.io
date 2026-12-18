@@ -1,5 +1,14 @@
 /* Towa Shixun Huang — homepage */
 
+/* Linux Biolinum by Philipp H. Poll, licensed under fonts/OFL-1.1.txt. */
+@font-face {
+  font-family: 'Linux Biolinum';
+  src: url('fonts/linux-biolinum-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light dark;
   --bg: #fcfcfa;
@@ -13,6 +22,7 @@
   --profile-link: #175cb0;
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial,
     'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+  --display: 'Linux Biolinum', var(--sans);
   --measure: 760px;
   --thumb: 208px;
   --radius: 4px;
@@ -172,16 +182,18 @@ a:hover {
 .name {
   grid-column: 1 / -1;
   margin: 0 0 0.25rem;
-  font-size: 2.5rem;
+  font-family: var(--display);
+  font-size: 2.875rem;
   font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.04em;
+  line-height: 1;
+  letter-spacing: -0.02em;
   color: var(--ink);
 }
 
 .name-alt {
   margin-left: 0.15em;
-  font-size: 0.5em;
+  font-family: var(--sans);
+  font-size: 0.435em;
   font-weight: 400;
   letter-spacing: 0;
   color: var(--muted);
@@ -378,12 +390,17 @@ h2 {
   margin: 0 0.5em;
 }
 
-.publication-title {
-  font-size: 1.0625rem;
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: -0.005em;
+.publication-title,
+.experience-place {
+  font-family: var(--display);
+  font-size: 1.15625rem;
+  font-weight: 700;
+  line-height: 1.29;
+  letter-spacing: -0.012em;
   color: var(--ink);
+}
+
+.publication-title {
   text-wrap: balance;
 }
 
@@ -450,12 +467,6 @@ h2 {
   gap: 1rem;
 }
 
-.experience-place {
-  font-size: 1.0625rem;
-  font-weight: 600;
-  color: var(--ink);
-}
-
 .experience-date {
   color: var(--muted);
   font-variant-numeric: tabular-nums;
@@ -505,7 +516,7 @@ h2 {
   }
 
   .name {
-    font-size: clamp(1.5rem, 7.5vw, 2rem);
+    font-size: clamp(1.375rem, 7.85vw, 2.25rem);
     text-align: center;
   }
 
@@ -515,6 +526,7 @@ h2 {
 
   .news-list li {
     padding-left: 0;
+    text-wrap: balance;
   }
 
   .news-date {
@@ -578,14 +590,12 @@ h2 {
 }
 .first-label { margin: 0 0 0.15rem; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink); }
 .first-label::before { content: ""; display: inline-block; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: currentColor; margin-right: 0.45rem; vertical-align: 0.08rem; }
-.publication-item.first-author .publication-title { font-weight: 650; }
 .publication-note b { color: var(--ink); font-weight: 600; margin-right: 0.3rem; }
 
 /* 11-24 round 2: venue only when accepted (highlighted) */
 .first-label { display: none; }
 .venue-accepted { color: #9c3d12; font-weight: 600; }
 .venue-accepted em { font-style: italic; }
-.publication-item.first-author .publication-title { font-weight: 600; }
 @media (prefers-color-scheme: dark) {
   .venue-accepted { color: #f0a072; }
 }
