@@ -169,6 +169,14 @@ a:hover {
   text-decoration: underline;
 }
 
+.hero .collaboration {
+  background: color-mix(in srgb, var(--profile-link) 10%, var(--bg));
+  color: inherit;
+  padding: 0.08em 0.2em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
 .hero .refs,
 .hero .email-invite {
   white-space: nowrap;
