@@ -254,15 +254,11 @@ a:hover {
 
 /* ---------- Section heads ---------- */
 
-.section-head,
-.collapsible-summary {
+.section-head {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
-}
-
-.section-head {
   margin-bottom: 2rem;
 }
 
@@ -283,15 +279,11 @@ h2 {
 }
 
 /* Toggles: plain text, the active one is ink + underlined. */
-.filter-btn,
-.collapsible-toggle {
+.filter-btn {
   font-family: inherit;
   font-size: 0.8125rem;
   line-height: 1.5rem;
   color: var(--muted);
-}
-
-.filter-btn {
   position: relative;
   margin: 0;
   padding: 0;
@@ -319,7 +311,7 @@ h2 {
   text-underline-offset: 0.4em;
 }
 
-/* ---------- News ---------- */
+/* ---------- News and talk dates ---------- */
 
 .news-list {
   margin: 0;
@@ -329,13 +321,14 @@ h2 {
   gap: 0.75rem;
 }
 
-/* li is a block with a hanging date, so inline links / emphasis flow normally */
-.news-list li {
+.news-list li,
+.talk {
   position: relative;
   padding-left: 6.5rem;
 }
 
-.news-date {
+.news-date,
+.talk time {
   position: absolute;
   left: 0;
   top: 0;
@@ -393,16 +386,14 @@ h2 {
 }
 
 .publication-title,
-.experience-place {
+.talk-title {
+  margin: 0;
   font-family: var(--display);
   font-size: 1.15625rem;
   font-weight: 700;
   line-height: 1.29;
   letter-spacing: -0.012em;
   color: var(--ink);
-}
-
-.publication-title {
   text-wrap: balance;
 }
 
@@ -422,70 +413,12 @@ h2 {
   color: var(--muted);
 }
 
-/* ---------- Experience (collapsible) ---------- */
+/* ---------- Talks ---------- */
 
-.collapsible-summary {
-  list-style: none;
-  cursor: pointer;
-}
-
-.collapsible-summary::-webkit-details-marker {
-  display: none;
-}
-
-.collapsible-toggle {
-  transition: color 0.15s ease;
-}
-
-.collapsible-summary:hover .collapsible-toggle {
-  color: var(--ink);
-}
-
-.collapsible-toggle::after {
-  content: "Show";
-}
-
-.collapsible-section[open] .collapsible-toggle::after {
-  content: "Hide";
-}
-
-.collapsible-content {
-  display: grid;
-  gap: 2rem;
-  margin-top: 2rem;
-}
-
-.experience-item {
-  display: grid;
-  gap: 0.15rem;
+.talk p {
+  margin-top: 0.3rem;
   font-size: 0.9375rem;
   line-height: 1.6;
-}
-
-.experience-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-}
-
-.experience-date {
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
-.experience-role {
-  color: var(--ink);
-}
-
-.experience-role ~ p {
-  color: var(--muted);
-}
-
-.experience-role ~ p strong {
-  font-weight: 500;
-  color: var(--text);
 }
 
 /* ---------- Phone ---------- */
@@ -530,12 +463,14 @@ h2 {
     gap: 1rem;
   }
 
-  .news-list li {
+  .news-list li,
+  .talk {
     padding-left: 0;
     text-wrap: balance;
   }
 
-  .news-date {
+  .news-date,
+  .talk time {
     position: static;
     display: block;
     font-size: 0.8125rem;
@@ -554,15 +489,6 @@ h2 {
   .publication-item > video {
     margin-top: 0;
   }
-
-  .experience-head {
-    flex-direction: column;
-    gap: 0;
-  }
-
-  .experience-date {
-    font-size: 0.8125rem;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -580,8 +506,7 @@ h2 {
 
 @media print {
   .skip-link,
-  .publication-controls,
-  .collapsible-toggle {
+  .publication-controls {
     display: none;
   }
 }
