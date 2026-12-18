@@ -169,7 +169,8 @@ a:hover {
   text-decoration: underline;
 }
 
-.hero .refs {
+.hero .refs,
+.hero .email-invite {
   white-space: nowrap;
 }
 
@@ -217,12 +218,13 @@ a:hover {
 .hero-links {
   display: flex;
   justify-content: center;
+  margin-inline: -0.25rem;
 }
 
 .hero-links a {
   display: grid;
   place-items: center;
-  width: 20%;
+  flex: 1;
   max-width: 2.75rem;
   height: 2.75rem;
   text-decoration: none;
@@ -513,6 +515,10 @@ h2 {
     width: clamp(11rem, 50vw, 13.75rem);
     justify-self: center;
     gap: 0.25rem;
+  }
+
+  .hero-links {
+    margin-inline: -1.25rem;
   }
 
   .name {
