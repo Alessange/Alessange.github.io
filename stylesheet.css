@@ -1,5 +1,4 @@
-/* Towa Shixun Huang — homepage. Minimal editorial style:
-   one column, hairline section rules, no cards / shadows / fills, no accent colour. */
+/* Towa Shixun Huang — homepage */
 
 :root {
   color-scheme: light dark;
@@ -11,10 +10,9 @@
   --underline: #c6c5bf;
   --media-bg: #f1f0ec;
   --author-self-color: #1f4e8c;
+  --profile-link: #175cb0;
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial,
     'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
-  --serif: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', Georgia,
-    'Songti SC', 'Noto Serif CJK SC', serif;
   --measure: 760px;
   --thumb: 208px;
   --radius: 4px;
@@ -30,6 +28,7 @@
     --underline: #4b4d54;
     --media-bg: #1b1c1f;
     --author-self-color: #8ab4f8;
+    --profile-link: #8ab4f8;
   }
 }
 
@@ -137,8 +136,8 @@ a:hover {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 168px;
-  column-gap: 3.5rem;
+  grid-template-columns: minmax(0, 1fr) max(13rem, 25.5%);
+  gap: 1rem clamp(1.5rem, 4vw, 2.75rem);
   align-items: start;
 }
 
@@ -146,18 +145,37 @@ a:hover {
   outline: none;
 }
 
-.hero-text {
-  display: grid;
-  gap: 1rem;
+.hero > p {
+  grid-column: 1;
+  text-wrap: pretty;
+}
+
+.hero > p a {
+  color: var(--profile-link);
+  text-decoration: none;
+}
+
+.hero > p a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+
+.hero .refs {
+  white-space: nowrap;
+}
+
+@media (min-width: 24rem) {
+  .hero strong {
+    white-space: nowrap;
+  }
 }
 
 .name {
-  margin: 0 0 0.5rem;
-  font-family: var(--serif);
+  grid-column: 1 / -1;
+  margin: 0 0 0.25rem;
   font-size: 2.5rem;
-  font-weight: 500;
-  line-height: 1.12;
-  letter-spacing: -0.015em;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
   color: var(--ink);
 }
 
@@ -170,34 +188,54 @@ a:hover {
   white-space: nowrap;
 }
 
-.hero-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.25rem 0.6rem;
-  margin-top: 0.5rem;
-  font-size: 0.9375rem;
-}
-
-.hero-links .sep {
-  color: var(--underline);
-}
-
-.hero-photo-wrap {
-  padding-top: 0.5rem;
-}
-
-.hero-photo-wrap a {
-  display: block;
+.hero-profile {
+  grid-column: 2;
+  grid-row: 2 / span 3;
+  display: grid;
+  gap: 0.5rem;
 }
 
 .hero-photo {
   width: 100%;
   height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
   border-radius: var(--radius);
   background: var(--media-bg);
+}
+
+.hero-links {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-links a {
+  display: grid;
+  place-items: center;
+  width: 20%;
+  max-width: 2.75rem;
+  height: 2.75rem;
+  text-decoration: none;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.hero-links a:is(:hover, :focus-visible) {
+  color: var(--profile-link);
+}
+
+.hero-links svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: currentColor;
+}
+
+@media (min-width: 701px) and (max-width: 860px) {
+  .hero-profile {
+    grid-row: 2 / span 2;
+  }
+
+  .hero > p:last-of-type {
+    grid-column: 1 / -1;
+  }
 }
 
 /* ---------- Section heads ---------- */
@@ -456,22 +494,19 @@ h2 {
 
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 1.5rem;
   }
 
-  .hero-photo-wrap {
-    order: -1;
-    width: 104px;
-    padding-top: 0;
+  .hero-profile {
+    grid-column: 1;
+    grid-row: 2;
+    width: clamp(11rem, 50vw, 13.75rem);
+    justify-self: center;
+    gap: 0.25rem;
   }
 
   .name {
-    font-size: 2rem;
-  }
-
-  .hero-links {
-    gap: 0.25rem 0.4rem;
-    font-size: 0.875rem;
+    font-size: clamp(1.5rem, 7.5vw, 2rem);
+    text-align: center;
   }
 
   .news-list {
@@ -535,7 +570,7 @@ h2 {
 
 /* ---------- 11-24 owner feedback: compact, one-line news, first author, TL;DR ---------- */
 :root { --measure: 1000px; }
-.site-shell { padding: 3.5rem 0 4.5rem; }
+.site-shell { padding: clamp(2rem, 5vw, 3.5rem) 0 4.5rem; }
 .block { margin-top: 2.6rem; padding-top: 1.2rem; }
 .publication-list { gap: 1.9rem; }
 @media (min-width: 701px) {
